@@ -7,6 +7,7 @@ let students = [
   { id: 2, name: 'Jane', age: 21 },
   { id: 3, name: 'Jim', age: 22 },
   { id: 4, name: 'Sara', age: 23 },
+  { id: 5, name: 'David', age: 24 },
 ];
 
 app.get('/students', (req, res) => {
